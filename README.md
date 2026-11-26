@@ -1,20 +1,51 @@
-## Bem-vindo(a) ao perfil do Matheus 😁
+<h2 align="center">Olá, eu sou o Matheus 👋</h2>
 
- <div>
-   <a href="https://github.com/matheuslabanca">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=matheuslabanca&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=matheuslabanca&layout=compact&langs_count=6&theme=tokyonight"/>
-</div>
-    
-<div style="display: inline_block"><br>
-  <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-</div>
- 
-<br>
- 
-<div>
-  <a href = "mailto:matheusvictorcosta1@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/matheusvrc" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
+<p align="center">
+  Desenvolvo automações, painéis de dados e aplicações web que tiram trabalho repetitivo da rotina<br>
+  e entregam informação organizada para quem precisa decidir.
+</p>
+
+---
+
+### 🧩 O que eu construo
+
+| | Área | O que faço |
+|---|---|---|
+| 🤖 | **Automação de processos** | Robôs em Python + Selenium que consultam portais web, baixam e leem documentos (PDF), cruzam os dados com planilhas e atualizam tudo sozinhos, com checkpoint para retomar de onde pararam e proteção contra sobrescrever dados. |
+| 🖥️ | **Aplicações desktop** | Central de automações em PySide6: execução em segundo plano (QThread), logs e progresso em tempo real, configuração persistente e interface escura no estilo painel de controle. |
+| 🌐 | **Aplicações web** | Sistemas de gestão de equipe em React + Supabase, com tarefas, rotinas, acompanhamento de processos, controle de acesso por papéis (RLS) e cofre de senhas com criptografia no navegador. Instaláveis como app (PWA). |
+| 📊 | **Análise de dados** | Dashboards em Power BI (Power Query e DAX) para acompanhamento de indicadores e apoio à decisão, com integração a planilhas Google. |
+
+### 🛠️ Ferramentas
+
+**Linguagens e bibliotecas**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Qt](https://img.shields.io/badge/PySide6_(Qt)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Dados e infraestrutura**<br>
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets_API-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Ambiente**<br>
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+### ⚙️ Como eu trabalho
+
+- **Robustez antes de tudo:** automação boa é a que aguenta site lento, CAPTCHA, página carregada pela metade e queda no meio da execução.
+- **Dado não se perde:** checkpoint, logs e validação antes de gravar. Nada é sobrescrito sem conferência.
+- **Feito para quem usa:** interface clara e resultado pronto para a rotina, não só código que funciona.
+
+### 📫 Contato
+
+<a href="https://www.linkedin.com/in/matheusvrc"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:matheusvictorcosta1@gmail.com"><img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
