@@ -39,6 +39,19 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 
+### 📈 Atividade
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=MatheusLabanca&theme=transparent&hide_border=true&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img src="./profile/snake.svg" alt="Animação das contribuições" />
+  </picture>
+</p>
+
 ### ⚙️ Como eu trabalho
 
 - **Robustez antes de tudo:** automação boa é a que aguenta site lento, CAPTCHA, página carregada pela metade e queda no meio da execução.
